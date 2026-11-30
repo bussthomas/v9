@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="127.4mm" height="133.3mm" viewBox="-165.00 -554.00 637.00 666.50"><defs>
+<pattern id="schraffur-grundriss-bestand" patternUnits="userSpaceOnUse" width="6.0" height="6.0" patternTransform="rotate(45)">
+<line x1="0" y1="0" x2="0" y2="6.0" stroke="#4a4a48" stroke-width="0.6"/></pattern>
+<pattern id="schraffur_hell-grundriss-bestand" patternUnits="userSpaceOnUse" width="8.0" height="8.0" patternTransform="rotate(-45)">
+<line x1="0" y1="0" x2="0" y2="8.0" stroke="#9a968f" stroke-width="0.5"/></pattern>
+</defs><rect x="-165" y="-554.0" width="637.0" height="666.5" fill="#fff"/><line x1="0.00" y1="-261.96" x2="327.00" y2="-261.96" stroke="#b4690e" stroke-width="0.90" stroke-dasharray="15.0 4.0 3.0 4.0"/>
+<text x="184.00" y="-265.96" font-size="8.10" text-anchor="middle" fill="#b4690e" font-weight="normal" font-family="Helvetica, Arial, sans-serif">Beginn Schräge (≈ 2,50 m)</text>
+<line x1="0.00" y1="-306.96" x2="327.00" y2="-306.96" stroke="#b4690e" stroke-width="0.90" stroke-dasharray="15.0 4.0 3.0 4.0"/>
+<text x="184.00" y="-310.96" font-size="8.10" text-anchor="middle" fill="#b4690e" font-weight="normal" font-family="Helvetica, Arial, sans-serif">Höhe 2,00 m</text>
+<line x1="0.00" y1="-396.96" x2="327.00" y2="-396.96" stroke="#b4690e" stroke-width="0.90" stroke-dasharray="15.0 4.0 3.0 4.0"/>
+<text x="62.00" y="-400.96" font-size="8.10" text-anchor="middle" fill="#b4690e" font-weight="normal" font-family="Helvetica, Arial, sans-serif">Höhe 1,00 m</text>
+<rect x="-10.00" y="-76.00" width="10.00" height="93.50" rx="0" fill="url(#schraffur-grundriss-bestand)" stroke="#1d1d1b" stroke-width="2.50" />
+<rect x="-10.00" y="-459.00" width="10.00" height="294.50" rx="0" fill="url(#schraffur-grundriss-bestand)" stroke="#1d1d1b" stroke-width="2.50" />
+<rect x="327.00" y="-75.50" width="40.00" height="93.00" rx="0" fill="url(#schraffur-grundriss-bestand)" stroke="#1d1d1b" stroke-width="2.50" />
+<rect x="327.00" y="-459.00" width="40.00" height="245.00" rx="0" fill="url(#schraffur-grundriss-bestand)" stroke="#1d1d1b" stroke-width="2.50" />
+<line x1="341.00" y1="-75.50" x2="341.00" y2="-214.00" stroke="#1d1d1b" stroke-width="0.90"/>
+<line x1="347.00" y1="-75.50" x2="347.00" y2="-214.00" stroke="#1d1d1b" stroke-width="0.90"/>
+<line x1="353.00" y1="-75.50" x2="353.00" y2="-214.00" stroke="#1d1d1b" stroke-width="0.90"/>
+<line x1="327.00" y1="-75.50" x2="327.00" y2="-214.00" stroke="#1d1d1b" stroke-width="0.90"/>
+<line x1="367.00" y1="-75.50" x2="367.00" y2="-214.00" stroke="#1d1d1b" stroke-width="0.90"/>
+<text x="377.00" y="-138.75" font-size="9.00" text-anchor="start" fill="#1d1d1b" font-weight="normal" font-family="Helvetica, Arial, sans-serif">BR 75</text>
+<rect x="-10.00" y="0.00" width="377.00" height="17.50" rx="0" fill="url(#schraffur-grundriss-bestand)" stroke="#1d1d1b" stroke-width="2.50" />
+<rect x="-10.00" y="-459.00" width="377.00" height="30.00" rx="0" fill="url(#schraffur-grundriss-bestand)" stroke="#1d1d1b" stroke-width="2.50" />
+<line x1="0.00" y1="-76.00" x2="84.50" y2="-76.00" stroke="#1d1d1b" stroke-width="1.50"/>
+<path d="M 84.50 -76.00 A 84.50 84.50 0 0 1 0.00 -160.50" fill="none" stroke="#1d1d1b" stroke-width="0.90" stroke-dasharray="5.0 3.0"/>
+<rect x="240.00" y="-355.00" width="87.00" height="190.00" rx="0" fill="#fff" stroke="#1d1d1b" stroke-width="1.50" />
+<rect x="247.00" y="-347.00" width="74.00" height="174.00" rx="10" fill="none" stroke="#1d1d1b" stroke-width="0.90" />
+<circle cx="283.50" cy="-187.00" r="2.50" fill="none" stroke="#1d1d1b" stroke-width="1.50"/>
+<text x="283.50" y="-260.00" font-size="9.00" text-anchor="middle" fill="#1d1d1b" font-weight="normal" font-family="Helvetica, Arial, sans-serif" transform="rotate(-90 283.50 -260.00)">Badewanne</text>
+<rect x="0.00" y="-280.00" width="86.00" height="120.00" rx="0" fill="#fff" stroke="#1d1d1b" stroke-width="1.50" />
+<line x1="0.00" y1="-160.00" x2="86.00" y2="-280.00" stroke="#1d1d1b" stroke-width="0.90"/>
+<line x1="0.00" y1="-280.00" x2="86.00" y2="-160.00" stroke="#1d1d1b" stroke-width="0.90"/>
+<text x="43.00" y="-140.00" font-size="9.00" text-anchor="middle" fill="#1d1d1b" font-weight="normal" font-family="Helvetica, Arial, sans-serif">Duschtasse</text>
+<rect x="45.00" y="-50.00" width="155.00" height="50.00" rx="0" fill="#fff" stroke="#1d1d1b" stroke-width="1.50" />
+<rect x="61.00" y="-44.00" width="44.00" height="36.00" rx="8" fill="none" stroke="#1d1d1b" stroke-width="0.90" />
+<rect x="140.00" y="-44.00" width="44.00" height="36.00" rx="8" fill="none" stroke="#1d1d1b" stroke-width="0.90" />
+<text x="122.50" y="-60.00" font-size="9.00" text-anchor="middle" fill="#1d1d1b" font-weight="normal" font-family="Helvetica, Arial, sans-serif">Doppel-Waschtisch</text>
+<rect x="248.00" y="-55.00" width="36.00" height="55.00" rx="12" fill="#fff" stroke="#1d1d1b" stroke-width="1.50" />
+<text x="266.00" y="-65.00" font-size="9.00" text-anchor="middle" fill="#1d1d1b" font-weight="normal" font-family="Helvetica, Arial, sans-serif">WC</text>
+<text x="175.00" y="-112.00" font-size="9.00" text-anchor="middle" fill="#6b6b6b" font-weight="normal" font-style="italic" font-family="Helvetica, Arial, sans-serif">Bestand (ca., aus Bauplan abgelesen)</text>
+<text x="175.00" y="-96.00" font-size="8.10" text-anchor="middle" fill="#6b6b6b" font-weight="normal" font-family="Helvetica, Arial, sans-serif">Fußbodenheizung vorhanden</text>
+<line x1="0.00" y1="77.50" x2="327.00" y2="77.50" stroke="#3a3a3a" stroke-width="0.65"/>
+<line x1="-4.50" y1="82.00" x2="4.50" y2="73.00" stroke="#3a3a3a" stroke-width="0.90"/>
+<line x1="0.00" y1="71.00" x2="0.00" y2="84.00" stroke="#3a3a3a" stroke-width="0.65"/>
+<line x1="322.50" y1="82.00" x2="331.50" y2="73.00" stroke="#3a3a3a" stroke-width="0.90"/>
+<line x1="327.00" y1="71.00" x2="327.00" y2="84.00" stroke="#3a3a3a" stroke-width="0.65"/>
+<text x="163.50" y="73.50" font-size="9.00" text-anchor="middle" fill="#3a3a3a" font-weight="normal" font-family="Helvetica, Arial, sans-serif">327</text>
+<line x1="-90.00" y1="-429.00" x2="-90.00" y2="0.00" stroke="#3a3a3a" stroke-width="0.65"/>
+<line x1="-94.50" y1="4.50" x2="-85.50" y2="-4.50" stroke="#3a3a3a" stroke-width="0.90"/>
+<line x1="-96.50" y1="0.00" x2="-83.50" y2="0.00" stroke="#3a3a3a" stroke-width="0.65"/>
+<line x1="-94.50" y1="-71.50" x2="-85.50" y2="-80.50" stroke="#3a3a3a" stroke-width="0.90"/>
+<line x1="-96.50" y1="-76.00" x2="-83.50" y2="-76.00" stroke="#3a3a3a" stroke-width="0.65"/>
+<line x1="-94.50" y1="-160.00" x2="-85.50" y2="-169.00" stroke="#3a3a3a" stroke-width="0.90"/>
+<line x1="-96.50" y1="-164.50" x2="-83.50" y2="-164.50" stroke="#3a3a3a" stroke-width="0.65"/>
+<line x1="-94.50" y1="-424.50" x2="-85.50" y2="-433.50" stroke="#3a3a3a" stroke-width="0.90"/>
+<line x1="-96.50" y1="-429.00" x2="-83.50" y2="-429.00" stroke="#3a3a3a" stroke-width="0.65"/>
+<text x="-94.00" y="-38.00" font-size="9.00" text-anchor="middle" fill="#3a3a3a" font-weight="normal" font-family="Helvetica, Arial, sans-serif" transform="rotate(-90 -94.00 -38.00)">76</text>
+<text x="-94.00" y="-120.25" font-size="9.00" text-anchor="middle" fill="#3a3a3a" font-weight="normal" font-family="Helvetica, Arial, sans-serif" transform="rotate(-90 -94.00 -120.25)">88,5</text>
+<text x="-94.00" y="-296.75" font-size="9.00" text-anchor="middle" fill="#3a3a3a" font-weight="normal" font-family="Helvetica, Arial, sans-serif" transform="rotate(-90 -94.00 -296.75)">264,5</text>
+<line x1="-140.00" y1="-429.00" x2="-140.00" y2="0.00" stroke="#3a3a3a" stroke-width="0.65"/>
+<line x1="-144.50" y1="4.50" x2="-135.50" y2="-4.50" stroke="#3a3a3a" stroke-width="0.90"/>
+<line x1="-146.50" y1="0.00" x2="-133.50" y2="0.00" stroke="#3a3a3a" stroke-width="0.65"/>
+<line x1="-144.50" y1="-424.50" x2="-135.50" y2="-433.50" stroke="#3a3a3a" stroke-width="0.90"/>
+<line x1="-146.50" y1="-429.00" x2="-133.50" y2="-429.00" stroke="#3a3a3a" stroke-width="0.65"/>
+<text x="-144.00" y="-214.50" font-size="9.00" text-anchor="middle" fill="#3a3a3a" font-weight="normal" font-family="Helvetica, Arial, sans-serif" transform="rotate(-90 -144.00 -214.50)">429</text>
+<line x1="427.00" y1="-429.00" x2="427.00" y2="0.00" stroke="#3a3a3a" stroke-width="0.65"/>
+<line x1="422.50" y1="4.50" x2="431.50" y2="-4.50" stroke="#3a3a3a" stroke-width="0.90"/>
+<line x1="420.50" y1="0.00" x2="433.50" y2="0.00" stroke="#3a3a3a" stroke-width="0.65"/>
+<line x1="422.50" y1="-71.00" x2="431.50" y2="-80.00" stroke="#3a3a3a" stroke-width="0.90"/>
+<line x1="420.50" y1="-75.50" x2="433.50" y2="-75.50" stroke="#3a3a3a" stroke-width="0.65"/>
+<line x1="422.50" y1="-209.50" x2="431.50" y2="-218.50" stroke="#3a3a3a" stroke-width="0.90"/>
+<line x1="420.50" y1="-214.00" x2="433.50" y2="-214.00" stroke="#3a3a3a" stroke-width="0.65"/>
+<line x1="422.50" y1="-424.50" x2="431.50" y2="-433.50" stroke="#3a3a3a" stroke-width="0.90"/>
+<line x1="420.50" y1="-429.00" x2="433.50" y2="-429.00" stroke="#3a3a3a" stroke-width="0.65"/>
+<text x="437.00" y="-37.75" font-size="9.00" text-anchor="middle" fill="#3a3a3a" font-weight="normal" font-family="Helvetica, Arial, sans-serif" transform="rotate(-90 437.00 -37.75)">75,5</text>
+<text x="437.00" y="-144.75" font-size="9.00" text-anchor="middle" fill="#3a3a3a" font-weight="normal" font-family="Helvetica, Arial, sans-serif" transform="rotate(-90 437.00 -144.75)">138,5</text>
+<text x="437.00" y="-321.50" font-size="9.00" text-anchor="middle" fill="#3a3a3a" font-weight="normal" font-family="Helvetica, Arial, sans-serif" transform="rotate(-90 437.00 -321.50)">215</text></svg>

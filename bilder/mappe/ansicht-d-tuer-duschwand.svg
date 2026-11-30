@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="124.3mm" height="79.4mm" viewBox="-87.50 -285.00 621.50 397.00"><defs>
+<pattern id="schraffur-ansicht-d-tuer-duschwand" patternUnits="userSpaceOnUse" width="6.0" height="6.0" patternTransform="rotate(45)">
+<line x1="0" y1="0" x2="0" y2="6.0" stroke="#4a4a48" stroke-width="0.6"/></pattern>
+<pattern id="schraffur_hell-ansicht-d-tuer-duschwand" patternUnits="userSpaceOnUse" width="8.0" height="8.0" patternTransform="rotate(-45)">
+<line x1="0" y1="0" x2="0" y2="8.0" stroke="#9a968f" stroke-width="0.5"/></pattern>
+<clipPath id="fd-ansicht-d-tuer-duschwand"><polygon points="164.50,0.00 164.50,-250.00 261.96,-250.00 304.50,-202.73 304.50,0.00"/></clipPath></defs><rect x="-87.5" y="-285.0" width="621.5" height="397.0" fill="#fff"/><polygon points="0.00,0.00 0.00,-250.00 261.96,-250.00 429.00,-64.40 429.00,0.00" fill="#fff" stroke="#1d1d1b" stroke-width="2.50" />
+<rect x="-17.50" y="-250.00" width="17.50" height="250.00" rx="0" fill="url(#schraffur-ansicht-d-tuer-duschwand)" stroke="#1d1d1b" stroke-width="2.50" />
+<rect x="429.00" y="-64.40" width="30.00" height="64.40" rx="0" fill="url(#schraffur-ansicht-d-tuer-duschwand)" stroke="#1d1d1b" stroke-width="2.50" />
+<rect x="-17.50" y="0.00" width="476.50" height="15.00" rx="0" fill="url(#schraffur-ansicht-d-tuer-duschwand)" stroke="#1d1d1b" stroke-width="2.50" />
+<rect x="76.00" y="-200.00" width="88.50" height="200.00" rx="0" fill="#fff" stroke="#1d1d1b" stroke-width="1.50" />
+<rect x="80.00" y="-196.00" width="80.50" height="196.00" rx="0" fill="none" stroke="#1d1d1b" stroke-width="0.90" />
+<rect x="148.50" y="-107.00" width="10.00" height="4.00" rx="0" fill="#d9d9d9" stroke="#1d1d1b" stroke-width="0.90" />
+<text x="120.25" y="-100.00" font-size="9.00" text-anchor="middle" fill="#1d1d1b" font-weight="normal" font-family="Helvetica, Arial, sans-serif">Tür</text>
+<rect x="20.00" y="-150.00" width="50.00" height="120.00" rx="0" fill="#fff" stroke="#1d1d1b" stroke-width="0.90" />
+<line x1="22.00" y1="-34.00" x2="68.00" y2="-34.00" stroke="#1d1d1b" stroke-width="0.65"/>
+<line x1="22.00" y1="-41.00" x2="68.00" y2="-41.00" stroke="#1d1d1b" stroke-width="0.65"/>
+<line x1="22.00" y1="-48.00" x2="68.00" y2="-48.00" stroke="#1d1d1b" stroke-width="0.65"/>
+<line x1="22.00" y1="-55.00" x2="68.00" y2="-55.00" stroke="#1d1d1b" stroke-width="0.65"/>
+<line x1="22.00" y1="-62.00" x2="68.00" y2="-62.00" stroke="#1d1d1b" stroke-width="0.65"/>
+<line x1="22.00" y1="-69.00" x2="68.00" y2="-69.00" stroke="#1d1d1b" stroke-width="0.65"/>
+<line x1="22.00" y1="-76.00" x2="68.00" y2="-76.00" stroke="#1d1d1b" stroke-width="0.65"/>
+<line x1="22.00" y1="-83.00" x2="68.00" y2="-83.00" stroke="#1d1d1b" stroke-width="0.65"/>
+<line x1="22.00" y1="-90.00" x2="68.00" y2="-90.00" stroke="#1d1d1b" stroke-width="0.65"/>
+<line x1="22.00" y1="-97.00" x2="68.00" y2="-97.00" stroke="#1d1d1b" stroke-width="0.65"/>
+<line x1="22.00" y1="-104.00" x2="68.00" y2="-104.00" stroke="#1d1d1b" stroke-width="0.65"/>
+<line x1="22.00" y1="-111.00" x2="68.00" y2="-111.00" stroke="#1d1d1b" stroke-width="0.65"/>
+<line x1="22.00" y1="-118.00" x2="68.00" y2="-118.00" stroke="#1d1d1b" stroke-width="0.65"/>
+<line x1="22.00" y1="-125.00" x2="68.00" y2="-125.00" stroke="#1d1d1b" stroke-width="0.65"/>
+<line x1="22.00" y1="-132.00" x2="68.00" y2="-132.00" stroke="#1d1d1b" stroke-width="0.65"/>
+<line x1="22.00" y1="-139.00" x2="68.00" y2="-139.00" stroke="#1d1d1b" stroke-width="0.65"/>
+<line x1="22.00" y1="-146.00" x2="68.00" y2="-146.00" stroke="#1d1d1b" stroke-width="0.65"/>
+<circle cx="45.00" cy="-162.00" r="11.00" fill="#fff" stroke="#1d1d1b" stroke-width="0.90"/>
+<text x="45.00" y="-158.25" font-size="9.00" text-anchor="middle" fill="#1d1d1b" font-weight="bold" font-family="Helvetica, Arial, sans-serif">14</text>
+<rect x="0.00" y="-120.00" width="20.00" height="120.00" rx="0" fill="url(#schraffur_hell-ansicht-d-tuer-duschwand)" stroke="#1d1d1b" stroke-width="0.90" />
+<polygon points="164.50,0.00 164.50,-250.00 261.96,-250.00 304.50,-202.73 304.50,0.00" fill="#e7e5e1" stroke="none" stroke-width="1.50" />
+<g clip-path="url(#fd-ansicht-d-tuer-duschwand)"><line x1="164.50" y1="-250.00" x2="164.50" y2="0.00" stroke="#c9c6c0" stroke-width="0.65"/><line x1="284.50" y1="-250.00" x2="284.50" y2="0.00" stroke="#c9c6c0" stroke-width="0.65"/><line x1="164.50" y1="0.00" x2="304.50" y2="0.00" stroke="#c9c6c0" stroke-width="0.65"/><line x1="164.50" y1="-60.00" x2="304.50" y2="-60.00" stroke="#c9c6c0" stroke-width="0.65"/><line x1="164.50" y1="-120.00" x2="304.50" y2="-120.00" stroke="#c9c6c0" stroke-width="0.65"/><line x1="164.50" y1="-180.00" x2="304.50" y2="-180.00" stroke="#c9c6c0" stroke-width="0.65"/><line x1="164.50" y1="-240.00" x2="304.50" y2="-240.00" stroke="#c9c6c0" stroke-width="0.65"/></g>
+<polygon points="164.50,0.00 164.50,-250.00 261.96,-250.00 304.50,-202.73 304.50,0.00" fill="none" stroke="#1d1d1b" stroke-width="0.90" />
+<rect x="304.50" y="-202.73" width="15.00" height="202.73" rx="0" fill="url(#schraffur-ansicht-d-tuer-duschwand)" stroke="#1d1d1b" stroke-width="1.50" />
+<rect x="252.00" y="-113.00" width="36.00" height="6.00" rx="0" fill="#d9d9d9" stroke="#1d1d1b" stroke-width="0.90" />
+<rect x="268.80" y="-210.00" width="2.40" height="100.00" rx="0" fill="#d9d9d9" stroke="#1d1d1b" stroke-width="0.90" />
+<rect x="259.75" y="-209.00" width="20.50" height="1.50" rx="0" fill="#d9d9d9" stroke="#1d1d1b" stroke-width="0.90" />
+<rect x="190.00" y="-1.50" width="90.00" height="1.50" rx="0" fill="#9c9c9c" stroke="#1d1d1b" stroke-width="0.90" />
+<rect x="204.50" y="-200.00" width="100.00" height="200.00" rx="0" fill="#e3f1f7" stroke="#3f9cc4" stroke-width="0.90" fill-opacity="0.55"/>
+<text x="254.50" y="-170.00" font-size="9.00" text-anchor="middle" fill="#3f9cc4" font-weight="normal" font-family="Helvetica, Arial, sans-serif">Glaswand (davor)</text>
+<circle cx="298.00" cy="-110.00" r="11.00" fill="#fff" stroke="#1d1d1b" stroke-width="0.90"/>
+<text x="298.00" y="-106.25" font-size="9.00" text-anchor="middle" fill="#1d1d1b" font-weight="bold" font-family="Helvetica, Arial, sans-serif">11</text>
+<circle cx="235.00" cy="-12.00" r="11.00" fill="#fff" stroke="#1d1d1b" stroke-width="0.90"/>
+<text x="235.00" y="-8.25" font-size="9.00" text-anchor="middle" fill="#1d1d1b" font-weight="bold" font-family="Helvetica, Arial, sans-serif">12</text>
+<line x1="0.00" y1="55.00" x2="429.00" y2="55.00" stroke="#3a3a3a" stroke-width="0.65"/>
+<line x1="-4.50" y1="59.50" x2="4.50" y2="50.50" stroke="#3a3a3a" stroke-width="0.90"/>
+<line x1="0.00" y1="48.50" x2="0.00" y2="61.50" stroke="#3a3a3a" stroke-width="0.65"/>
+<line x1="71.50" y1="59.50" x2="80.50" y2="50.50" stroke="#3a3a3a" stroke-width="0.90"/>
+<line x1="76.00" y1="48.50" x2="76.00" y2="61.50" stroke="#3a3a3a" stroke-width="0.65"/>
+<line x1="160.00" y1="59.50" x2="169.00" y2="50.50" stroke="#3a3a3a" stroke-width="0.90"/>
+<line x1="164.50" y1="48.50" x2="164.50" y2="61.50" stroke="#3a3a3a" stroke-width="0.65"/>
+<line x1="300.00" y1="59.50" x2="309.00" y2="50.50" stroke="#3a3a3a" stroke-width="0.90"/>
+<line x1="304.50" y1="48.50" x2="304.50" y2="61.50" stroke="#3a3a3a" stroke-width="0.65"/>
+<line x1="315.00" y1="59.50" x2="324.00" y2="50.50" stroke="#3a3a3a" stroke-width="0.90"/>
+<line x1="319.50" y1="48.50" x2="319.50" y2="61.50" stroke="#3a3a3a" stroke-width="0.65"/>
+<line x1="424.50" y1="59.50" x2="433.50" y2="50.50" stroke="#3a3a3a" stroke-width="0.90"/>
+<line x1="429.00" y1="48.50" x2="429.00" y2="61.50" stroke="#3a3a3a" stroke-width="0.65"/>
+<text x="38.00" y="51.00" font-size="9.00" text-anchor="middle" fill="#3a3a3a" font-weight="normal" font-family="Helvetica, Arial, sans-serif">76</text>
+<text x="120.25" y="51.00" font-size="9.00" text-anchor="middle" fill="#3a3a3a" font-weight="normal" font-family="Helvetica, Arial, sans-serif">88,5</text>
+<text x="234.50" y="51.00" font-size="9.00" text-anchor="middle" fill="#3a3a3a" font-weight="normal" font-family="Helvetica, Arial, sans-serif">140</text>
+<text x="312.00" y="51.00" font-size="9.00" text-anchor="middle" fill="#3a3a3a" font-weight="normal" font-family="Helvetica, Arial, sans-serif">15</text>
+<text x="374.25" y="51.00" font-size="9.00" text-anchor="middle" fill="#3a3a3a" font-weight="normal" font-family="Helvetica, Arial, sans-serif">109,5</text>
+<line x1="0.00" y1="95.00" x2="429.00" y2="95.00" stroke="#3a3a3a" stroke-width="0.65"/>
+<line x1="-4.50" y1="99.50" x2="4.50" y2="90.50" stroke="#3a3a3a" stroke-width="0.90"/>
+<line x1="0.00" y1="88.50" x2="0.00" y2="101.50" stroke="#3a3a3a" stroke-width="0.65"/>
+<line x1="200.00" y1="99.50" x2="209.00" y2="90.50" stroke="#3a3a3a" stroke-width="0.90"/>
+<line x1="204.50" y1="88.50" x2="204.50" y2="101.50" stroke="#3a3a3a" stroke-width="0.65"/>
+<line x1="300.00" y1="99.50" x2="309.00" y2="90.50" stroke="#3a3a3a" stroke-width="0.90"/>
+<line x1="304.50" y1="88.50" x2="304.50" y2="101.50" stroke="#3a3a3a" stroke-width="0.65"/>
+<line x1="424.50" y1="99.50" x2="433.50" y2="90.50" stroke="#3a3a3a" stroke-width="0.90"/>
+<line x1="429.00" y1="88.50" x2="429.00" y2="101.50" stroke="#3a3a3a" stroke-width="0.65"/>
+<text x="102.25" y="91.00" font-size="9.00" text-anchor="middle" fill="#3a3a3a" font-weight="normal" font-family="Helvetica, Arial, sans-serif">204,5</text>
+<text x="254.50" y="91.00" font-size="9.00" text-anchor="middle" fill="#3a3a3a" font-weight="normal" font-family="Helvetica, Arial, sans-serif">100</text>
+<text x="366.75" y="91.00" font-size="9.00" text-anchor="middle" fill="#3a3a3a" font-weight="normal" font-family="Helvetica, Arial, sans-serif">124,5</text>
+<line x1="-62.50" y1="-250.00" x2="-62.50" y2="0.00" stroke="#3a3a3a" stroke-width="0.65"/>
+<line x1="-67.00" y1="4.50" x2="-58.00" y2="-4.50" stroke="#3a3a3a" stroke-width="0.90"/>
+<line x1="-69.00" y1="0.00" x2="-56.00" y2="0.00" stroke="#3a3a3a" stroke-width="0.65"/>
+<line x1="-67.00" y1="-25.50" x2="-58.00" y2="-34.50" stroke="#3a3a3a" stroke-width="0.90"/>
+<line x1="-69.00" y1="-30.00" x2="-56.00" y2="-30.00" stroke="#3a3a3a" stroke-width="0.65"/>
+<line x1="-67.00" y1="-145.50" x2="-58.00" y2="-154.50" stroke="#3a3a3a" stroke-width="0.90"/>
+<line x1="-69.00" y1="-150.00" x2="-56.00" y2="-150.00" stroke="#3a3a3a" stroke-width="0.65"/>
+<line x1="-67.00" y1="-195.50" x2="-58.00" y2="-204.50" stroke="#3a3a3a" stroke-width="0.90"/>
+<line x1="-69.00" y1="-200.00" x2="-56.00" y2="-200.00" stroke="#3a3a3a" stroke-width="0.65"/>
+<line x1="-67.00" y1="-245.50" x2="-58.00" y2="-254.50" stroke="#3a3a3a" stroke-width="0.90"/>
+<line x1="-69.00" y1="-250.00" x2="-56.00" y2="-250.00" stroke="#3a3a3a" stroke-width="0.65"/>
+<text x="-66.50" y="-15.00" font-size="9.00" text-anchor="middle" fill="#3a3a3a" font-weight="normal" font-family="Helvetica, Arial, sans-serif" transform="rotate(-90 -66.50 -15.00)">30</text>
+<text x="-66.50" y="-90.00" font-size="9.00" text-anchor="middle" fill="#3a3a3a" font-weight="normal" font-family="Helvetica, Arial, sans-serif" transform="rotate(-90 -66.50 -90.00)">120</text>
+<text x="-66.50" y="-175.00" font-size="9.00" text-anchor="middle" fill="#3a3a3a" font-weight="normal" font-family="Helvetica, Arial, sans-serif" transform="rotate(-90 -66.50 -175.00)">50</text>
+<text x="-66.50" y="-225.00" font-size="9.00" text-anchor="middle" fill="#3a3a3a" font-weight="normal" font-family="Helvetica, Arial, sans-serif" transform="rotate(-90 -66.50 -225.00)">50</text>
+<line x1="504.00" y1="-241.07" x2="504.00" y2="0.00" stroke="#3a3a3a" stroke-width="0.65"/>
+<line x1="499.50" y1="4.50" x2="508.50" y2="-4.50" stroke="#3a3a3a" stroke-width="0.90"/>
+<line x1="497.50" y1="0.00" x2="510.50" y2="0.00" stroke="#3a3a3a" stroke-width="0.65"/>
+<line x1="499.50" y1="-105.50" x2="508.50" y2="-114.50" stroke="#3a3a3a" stroke-width="0.90"/>
+<line x1="497.50" y1="-110.00" x2="510.50" y2="-110.00" stroke="#3a3a3a" stroke-width="0.65"/>
+<line x1="499.50" y1="-205.50" x2="508.50" y2="-214.50" stroke="#3a3a3a" stroke-width="0.90"/>
+<line x1="497.50" y1="-210.00" x2="510.50" y2="-210.00" stroke="#3a3a3a" stroke-width="0.65"/>
+<line x1="499.50" y1="-236.57" x2="508.50" y2="-245.57" stroke="#3a3a3a" stroke-width="0.90"/>
+<line x1="497.50" y1="-241.07" x2="510.50" y2="-241.07" stroke="#3a3a3a" stroke-width="0.65"/>
+<text x="514.00" y="-55.00" font-size="9.00" text-anchor="middle" fill="#3a3a3a" font-weight="normal" font-family="Helvetica, Arial, sans-serif" transform="rotate(-90 514.00 -55.00)">110</text>
+<text x="514.00" y="-160.00" font-size="9.00" text-anchor="middle" fill="#3a3a3a" font-weight="normal" font-family="Helvetica, Arial, sans-serif" transform="rotate(-90 514.00 -160.00)">100</text>
+<text x="514.00" y="-225.53" font-size="9.00" text-anchor="middle" fill="#3a3a3a" font-weight="normal" font-family="Helvetica, Arial, sans-serif" transform="rotate(-90 514.00 -225.53)">31,1</text></svg>
